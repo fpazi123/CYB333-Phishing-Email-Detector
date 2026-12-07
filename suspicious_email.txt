@@ -1,0 +1,10 @@
+From: Account Services <service@example.test>
+Subject: Important Account Update
+
+Please review your account immediately.
+
+Visit the following page for more information:
+https://account-update.example.test
+
+Thank you,
+Account Services

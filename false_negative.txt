@@ -1,0 +1,9 @@
+From: Document Services <documents@example.test>
+Subject: Shared Document
+
+A document has been shared with you.
+
+View document:
+https://documents.example.test/shared
+
+Thank you.

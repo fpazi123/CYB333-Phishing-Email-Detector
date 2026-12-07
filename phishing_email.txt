@@ -1,0 +1,10 @@
+From: PayPal Support <support@example.test>
+Subject: Urgent Account Warning
+
+Your account will be suspended within 24 hours.
+Act now and verify your password immediately.
+
+Visit this link:
+http://192.0.2.10/verify
+
+Failure to respond may result in account closure.

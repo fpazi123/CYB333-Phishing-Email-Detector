@@ -1,0 +1,9 @@
+From: University IT <helpdesk@example.edu>
+Subject: Urgent System Maintenance
+
+Please save your work immediately.
+The university network will undergo scheduled
+maintenance tonight.
+
+Thank you,
+IT Department

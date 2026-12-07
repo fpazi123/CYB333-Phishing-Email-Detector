@@ -1,0 +1,10 @@
+From: Sarah Johnson <sarah@example.com>
+Subject: Weekly Team Meeting
+
+Hello,
+
+Our weekly team meeting is scheduled for Monday
+at 10 AM. Please bring your project updates.
+
+Thank you,
+Sarah

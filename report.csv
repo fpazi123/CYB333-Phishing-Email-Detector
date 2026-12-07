@@ -1,0 +1,6 @@
+Email,Score,Risk,Reasons
+false_negative.txt,0,LOW,No indicators detected
+false_positive.txt,2,MEDIUM,Urgent or threatening language
+legitimate_email.txt,0,LOW,No indicators detected
+phishing_email.txt,11,HIGH,Urgent or threatening language; Request for sensitive information; Unencrypted HTTP link; URL uses an IP address; Sender name and domain mismatch
+suspicious_email.txt,2,MEDIUM,Urgent or threatening language
